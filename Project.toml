@@ -1,0 +1,26 @@
+name = "Foo"
+uuid = "b35eb529-e483-4241-9b31-ba34d4aa0d38"
+version = "0.1.0"
+authors = ["lassepe <lasse.peters@mailbox.org>"]
+
+[deps]
+Accessors = "7d9f7c33-5ae7-4f3b-8dc6-eff91059b697"
+AlphaZero = "8ed9eb0b-7496-408d-8c8b-2119aeea02cd"
+AutoHashEquals = "15f4f7f2-30c1-5605-9d31-71845cf9641f"
+CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+Memoization = "6fafb56a-5788-4b4e-91ca-c0cea6611c73"
+ProgressLogging = "33c8b6b6-d38a-422a-b730-caa89a2f386c"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Accessors = "0.1.43"
+AlphaZero = "0.5.5"
+AutoHashEquals = "2.2.0"
+CUDA = "5.9.6"
+GLMakie = "0.13.8"
+Memoization = "0.2.2"
+ProgressLogging = "0.1.6"
+StatsBase = "0.34.10"
+Test = "1.11.0"
